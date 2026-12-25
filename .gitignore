@@ -1,0 +1,11 @@
+# dependências (recriadas com composer install)
+/vendor/
+
+# cache da HP-API
+/cache/
+
+# editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
